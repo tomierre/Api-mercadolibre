@@ -13,7 +13,7 @@ CLIENT_ID = "TU_CLIENT_ID_AQUI"
 CLIENT_SECRET = "TU_CLIENT_SECRET_AQUI"
 
 # 2. Tu archivo de Google Cloud (La llave que acabas de bajar)
-KEY_PATH = "portfolio-data-479515-30c45df1a905.json"  # <--- ASEGÚRATE QUE ESTE NOMBRE SEA CORRECTO
+KEY_PATH = "TU_ARCHIVO_DE_CREDENCIALES.json"  # <--- ASEGÚRATE QUE ESTE NOMBRE SEA CORRECTO
 
 # 3. Dónde guardar en BigQuery (Proyecto.Dataset.Tabla)
 # Reemplaza 'tu-id-de-proyecto' con el ID real que sale en Google Cloud (no el nombre, el ID)
