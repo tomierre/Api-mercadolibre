@@ -1,0 +1,17 @@
+site_name: MELI Price Monitor
+site_description: Pipeline ETL automatizado para análisis de precios en E-commerce.
+site_author: Tu Nombre
+theme:
+  name: material
+  palette: 
+    primary: yellow # Color Mercado Libre
+    accent: blue
+  features:
+    - navigation.tabs
+    - content.code.copy
+
+nav:
+  - Inicio: index.md
+  - 1. Extracción (API): extraccion.md
+  - 2. Carga (BigQuery): bigquery.md
+  - 3. Dashboard (Streamlit): dashboard.md
